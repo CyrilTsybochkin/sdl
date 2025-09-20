@@ -1,0 +1,6 @@
+{
+  "host": "localhost",
+  "database": "sdl",
+  "port": 5432,
+  "options": "-c client_encoding=UTF8"
+}
